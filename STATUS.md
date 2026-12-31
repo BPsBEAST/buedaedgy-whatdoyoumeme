@@ -1,0 +1,3 @@
+# What Do You Meme? — v0.1.0
+
+Protótipo local 3–12 jogadores, sete legendas por candidato, respostas anónimas, juiz rotativo, classificação e baralhos originais PT-PT. Baralho +18 isolado limitado pela quantidade de cartas. 16 reações emoji provisórias, substituir por imagens de memes originais. Testes de browser ainda não executados. UI inicial inspirada no OS, falta alinhamento com Wordle e assets oficiais. Online e Party Mode na integração com OS após aprovação.
