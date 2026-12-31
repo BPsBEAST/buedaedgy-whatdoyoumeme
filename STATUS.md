@@ -1,3 +1,3 @@
-# What Do You Meme? — v0.2.0
+# What Do You Meme? — v0.3.0
 
-Modo local 3–12, legendas livres até 180 caracteres, juiz rotativo e respostas anónimas. Catálogo memes.json com entradas {label,url} HTTPS; vazio até existir biblioteca autorizada. Imagens externas em Cloudflare R2 na integração, WebP até 480 px, sem imagens incluídas no Pages. Apenas imagem atual e próxima; cache HTTP do alojamento, sem precache de memes na PWA. Fallback de emojis quando catálogo indisponível. R2 ainda não configurado, imagens reais por adicionar, testes de navegador e UI final pendentes. Online e Party Mode na integração. OS não alterado.
+Dois modos locais: legendas livres (180 caracteres) e cartas (sete por candidato, baralhos engraçado, +18 ou misto, 164 legendas originais). 3–12 jogadores, juiz rotativo, respostas anónimas, classificação, empate final. Catálogo HTTPS externo, pré-carregamento da próxima imagem, fallback emoji. UI responsiva inicial com animações e reduced motion. Sem imagens reais ainda: catálogo vazio, R2 por configurar na integração. Testes de navegador pendentes. Online e Party Mode na integração. OS não alterado.
